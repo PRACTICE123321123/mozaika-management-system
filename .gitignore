@@ -1,0 +1,16 @@
+# Файлы сборки Visual Studio
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.cache
+*.pdb
+*.vshost.*
+
+# Резервные копии
+*.backup
+*.tmp
+
+# Системные файлы
+Thumbs.db
+.DS_Store
